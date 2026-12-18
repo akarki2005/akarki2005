@@ -1,13 +1,10 @@
 ## Hi, I’m Aayush. 👋
 
-I study Computer Science at the University of Toronto and spend most of my time building backend systems or reading about distributed systems and cloud computing.
-
-#### Currently
-
-- SWE @ Shopify (Payments Platform 💳)
+I study Computer Science at the University of Toronto.
 
 #### Recently
 
+- SWE @ Shopify (Payments Platform 💳)
 - Backend SWE @ CIBC (Client servicing technology 🏦)
 - Open Source SWE @ UofT (Course prerequisite visualization 🎓 & Assignment submission & grading 📝)
 - AI Research @ The Matter Lab (AI agents for quantum chemistry ⚛️)
